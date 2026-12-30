@@ -103,3 +103,7 @@ info = {"password": "12345"}
 
 # ... but not:
 info = {"password": password}
+
+# Possible hardcoded password in an async function
+async def someAsyncFunction(user, password="Admin"):
+    print("Hi " + user)
